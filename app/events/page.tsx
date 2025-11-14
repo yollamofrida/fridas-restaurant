@@ -16,23 +16,7 @@ const upcomingEvents = [
       href: "https://www.facebook.com/people/Fridas-Mexican-Cuisine-Bar/61573033074144/"
     }
   },
-  {
-    title: "Upcoming! Texas Location",
-    description: "We're opening a new location in Texas!<br /><br /><strong>Dallas:</strong> 460 N Lamar St, Ste 400, Dallas, TX 75202",
-    date: "Opening Soon",
-    image: "/Fridas_Colored-1-removebg-preview.png",
-    alt: "Fridas Logo Texas Locations",
-    button: {
-      label: "Stay Tuned!",
-      href: "https://www.facebook.com/people/Fridas-Mexican-Cuisine-Bar/61573033074144/"
-    },
-    mapButtons: [
-      {
-        label: "View Dallas on Map",
-        href: "https://maps.google.com/?q=460+N+Lamar+St,+Ste+400,+Dallas,+TX+75202"
-      }
-    ],
-  },
+  
 ]
 
 const pastEvents = [
@@ -53,15 +37,16 @@ export default function EventsPage() {
   const [lightbox, setLightbox] = useState<null | { src: string; alt: string }>(null)
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-black via-gray-900 to-[#1a1a1a] flex flex-col items-center py-16 px-4">
+    <div className="min-h-screen bg-gradient-to-br from-black via-gray-900 to-[#1a1a1a] flex flex-col items-center justify-center py-16 px-4">
+      <div className="w-full max-w-5xl flex flex-col items-start gap-10 mb-20 mx-auto">
       {/* Upcoming Events Section */}
       <h1 className="text-4xl md:text-5xl font-extrabold mb-10 text-center text-white tracking-tight drop-shadow-lg animate-fade-in">Upcoming Events</h1>
-      <div className="w-full max-w-5xl flex flex-wrap justify-center gap-10 mb-20">
+      <div className="w-full max-w-5xl flex flex-wrap justify-start items-center gap-10 mb-20 mx-auto">
         {upcomingEvents.map((event, idx) => (
-          <div key={idx} className="rounded-2xl shadow-2xl border-4 border-[#06B6D4]/60 animate-fade-in bg-gray-950/90 relative overflow-hidden flex flex-col items-center p-0 max-w-md w-full">
+          <div className="rounded-2xl shadow-2xl border-4 border-[#06B6D4]/60 animate-fade-in bg-gradient-to-br from-black via-gray-900 to-[#1a1a1a] relative p-10 m-10 flex flex-col items-center text-center ml-40">
             <div className="absolute -top-10 -left-10 w-40 h-40 bg-[#06B6D4]/20 rounded-full blur-3xl animate-pulse z-0" />
             <div className="absolute -bottom-10 -right-10 w-40 h-40 bg-[#06B6D4]/20 rounded-full blur-3xl animate-pulse z-0" />
-            <div className="relative z-10 w-full flex flex-col items-center p-8">
+            <div className="relative z-10 w-full flex flex-col items-center text-center p-8">
               <h2 className="text-3xl md:text-4xl font-bold mb-2 text-center text-[#06B6D4] drop-shadow-lg tracking-tight">{event.title}</h2>
               {event.description && (
                 <p className="text-lg text-gray-200 mb-6 text-center font-medium" dangerouslySetInnerHTML={{ __html: event.description }} />
@@ -204,6 +189,7 @@ export default function EventsPage() {
           animation: bounce-slow 2.2s infinite;
         }
       `}</style>
+      </div>
     </div>
   )
 } 

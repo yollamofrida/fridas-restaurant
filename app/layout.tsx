@@ -6,6 +6,7 @@ import Header from "@/components/header"
 import Footer from "@/components/footer"
 import { ThemeProvider } from "@/components/theme-provider"
 import { Analytics } from '@vercel/analytics/next';
+import Script from "next/script";
 
 const inter = Inter({ subsets: ["latin"] })
 
@@ -69,15 +70,15 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en" style={{ backgroundColor: '#0A0A0A' }}>
-      <body className={`${inter.className} bg-black`}>
-        <ThemeProvider>
-          <Header />
-          <main className="pt-10 md:pt-40">{children}</main>
-          <Footer />
-          <Analytics />
-        </ThemeProvider>
-      </body>
-    </html>
-  )
+  <html lang="en">
+    <body className={`${inter.className} bg-black`}>
+      <ThemeProvider>
+        <Header />
+        <main className="pt-10 md:pt-40">{children}</main>
+        <Footer />
+        <Analytics />
+      </ThemeProvider>
+    </body>
+  </html>
+)
 }

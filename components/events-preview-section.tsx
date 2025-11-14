@@ -7,24 +7,11 @@ import { useScrollAnimation } from "@/hooks/use-scroll-animation"
 
 const previewEvents = [
   {
-    title: "Opening Soon! Nana's Bakery and Coffee",
+    title: "Opening December 7th! Nana's Bakery and Coffee",
     description: "Right next door to our main Oklahoma restaurant, we're opening Nana's Bakery and Coffee! Stay tuned for delicious pastries and fresh coffee.",
-    date: "Opening Soon",
-    image: "/nanas-bakery-logo.png",
+    date: "Opening December 7th",
+    image: "/Official Logo of Nanas.png",
     alt: "Nana's Bakery & Coffee logo",
-  },
-  {
-    title: "Upcoming! Texas Location",
-    description: "We're opening a new location in Texas!<br /><br /><strong>Dallas:</strong> 460 N Lamar St, Ste 400, Dallas, TX 75202",
-    date: "Opening Soon",
-    image: "/Fridas_Colored-1-removebg-preview.png",
-    alt: "Fridas Logo Texas Locations",
-    mapButtons: [
-      {
-        label: "View Dallas on Map",
-        href: "https://maps.google.com/?q=460+N+Lamar+St,+Ste+400,+Dallas,+TX+75202"
-      }
-    ],
   },
 ]
 
